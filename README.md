@@ -66,19 +66,51 @@
 
 TrackCourier.io provides an online parcel tracking service that aggregates tracking data from over 179 couriers worldwide. Users can enter tracking numbers to view real‑time shipment status, history, and delivery estimates across carriers such as DHL, FedEx, Aramex, and many regional services. The platform offers a public API allowing developers to integrate tracking functionality into applications, with endpoints for creating tracking requests, retrieving status updates, and accessing carrier‑specific details. Documentation and pricing information are publicly available.
 
-**Areas:** Shipment Tracking · Tracking API · Logistics · Tracking History
+**Areas:** Shipment Tracking · Tracking API · Logistics · Tracking History · API
 
 ## TrackCourier.io on APIs.io
 
 Everything profiled for TrackCourier.io is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/trackcourier-io/](https://apis.io/providers/trackcourier-io/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (4)
 
-- [TrackCourier.io API](https://apis.io/apis/trackcourier-io/trackcourier-io-api/) — TrackCourier.io API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-08); not the provider's own document.
+- [TrackCourier.io Couriers API](https://apis.io/apis/trackcourier-io/trackcourier-io-couriers-api/) — The Couriers API from TrackCourier.io, for couriers.
+- [TrackCourier.io Track API](https://apis.io/apis/trackcourier-io/trackcourier-io-track-api/) — The Track API from TrackCourier.io, for track.
+- [TrackCourier.io Tracking API](https://apis.io/apis/trackcourier-io/trackcourier-io-tracking-api/) — The Tracking API from TrackCourier.io, for tracking.
+- [TrackCourier.io Webhooks API](https://apis.io/apis/trackcourier-io/trackcourier-io-webhooks-api/) — The Webhooks API from TrackCourier.io, for webhooks.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Trackcourier Io Webhooks](https://apis.io/asyncapis/trackcourier-io/trackcourier-io-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [TrackCourier.io Agentic Access](https://apis.io/agentic-access/trackcourier-io/trackcourier-io-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Error](https://apis.io/schemas/trackcourier-io/trackcourier-io-error/)
+- [Webhook](https://apis.io/schemas/trackcourier-io/trackcourier-io-webhook/)
+- [WebhookCreateRequest](https://apis.io/schemas/trackcourier-io/trackcourier-io-webhook-create-request/)
+- [WebhookSigningSecret](https://apis.io/schemas/trackcourier-io/trackcourier-io-webhook-signing-secret/)
+- [WebhookUpdateRequest](https://apis.io/schemas/trackcourier-io/trackcourier-io-webhook-update-request/)
+- [WebhookWithItsSigningSecret](https://apis.io/schemas/trackcourier-io/trackcourier-io-webhook-with-its-signing-secret/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Trackcourier Io Context](https://apis.io/jsonld/trackcourier-io/trackcourier-io-context/)
 
 #### Governance rules (1)
 
@@ -86,10 +118,11 @@ Spectral rulesets for the provider's contracts.
 
 - [TrackCourier.io API Rules](https://apis.io/rules/trackcourier-io/trackcourier-io-rules/)
 
-#### Security (1)
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [TrackCourier.io Authentication](https://apis.io/security/trackcourier-io/trackcourier-io-authentication/)
 - [TrackCourier.io Domain Security](https://apis.io/security/trackcourier-io/trackcourier-io-domain-security/)
 
 #### Plans and pricing (1)
@@ -110,31 +143,31 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 39.5** — developing · rubric 0.34.0 · scored 2026-12-08
+**Kin Score 50.7** — developing · rubric 0.30.0 · scored 2026-12-12
 
 | Facet | Score |
 |---|---|
-| Discoverability | 53.6 |
-| Contract quality | 45.3 |
+| Discoverability | 62.5 |
+| Contract quality | 69.6 |
 | Contract governance | 79.1 |
-| Operational transparency | 14.3 |
-| Developer ergonomics | 11.6 |
+| Operational transparency | 21.4 |
+| Developer ergonomics | 23.8 |
 | Access clarity | 50.6 |
 
-**Agent readiness 19.9** — agent-aware
+**Agent readiness 36.5** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | — |
+| Agentic Access | unknown |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
-| OpenAPI Examples | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | — |
-| Event Surface Described | — |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -144,17 +177,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
-| Pagination Ratio | na |
+| Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
 | Onboarding Descriptor | — |
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
-| Oss Agent Tooling | na |
-| Cli | na |
 
-**Regulatory alignment 8.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 14.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/trackcourier-io/](https://apis.io/providers/trackcourier-io/).
 
