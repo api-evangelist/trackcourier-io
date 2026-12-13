@@ -143,18 +143,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 50.7** — developing · rubric 0.30.0 · scored 2026-12-12
+**Kin Score 54.4** — strong · rubric 0.27.0 · scored 2026-12-12
 
 | Facet | Score |
 |---|---|
 | Discoverability | 62.5 |
-| Contract quality | 69.6 |
+| Contract quality | 64.8 |
 | Contract governance | 79.1 |
-| Operational transparency | 21.4 |
-| Developer ergonomics | 23.8 |
-| Access clarity | 50.6 |
+| Operational transparency | 23.7 |
+| Developer ergonomics | 30.2 |
+| Access clarity | 62.6 |
 
-**Agent readiness 36.5** — agent-ready
+**Agent readiness 43.0** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -167,9 +167,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | verified |
 | OpenAPI Examples | partial |
 | Rate Limit Signal | — |
-| Event Surface Described | verified |
-| Agent Skills | — |
-| Well Known Catalog | — |
+| Event Surface Described | unknown |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
@@ -180,12 +180,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
-| Unattended Agent Grants | na |
 
-**Regulatory alignment 14.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 20.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/trackcourier-io/](https://apis.io/providers/trackcourier-io/).
 
