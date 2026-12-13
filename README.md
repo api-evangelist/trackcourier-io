@@ -72,10 +72,9 @@ TrackCourier.io provides an online parcel tracking service that aggregates track
 
 Everything profiled for TrackCourier.io is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/trackcourier-io/](https://apis.io/providers/trackcourier-io/)** — or go straight to one of the APIs or properties below.
 
-### APIs (4)
+### APIs (3)
 
 - [TrackCourier.io Couriers API](https://apis.io/apis/trackcourier-io/trackcourier-io-couriers-api/) — The Couriers API from TrackCourier.io, for couriers.
-- [TrackCourier.io Track API](https://apis.io/apis/trackcourier-io/trackcourier-io-track-api/) — The Track API from TrackCourier.io, for track.
 - [TrackCourier.io Tracking API](https://apis.io/apis/trackcourier-io/trackcourier-io-tracking-api/) — The Tracking API from TrackCourier.io, for tracking.
 - [TrackCourier.io Webhooks API](https://apis.io/apis/trackcourier-io/trackcourier-io-webhooks-api/) — The Webhooks API from TrackCourier.io, for webhooks.
 
@@ -143,33 +142,33 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 54.4** — strong · rubric 0.27.0 · scored 2026-12-12
+**Kin Score 26.0** — emerging · rubric 0.35.0 · scored 2026-12-12
 
 | Facet | Score |
 |---|---|
-| Discoverability | 62.5 |
-| Contract quality | 64.8 |
-| Contract governance | 79.1 |
-| Operational transparency | 23.7 |
-| Developer ergonomics | 30.2 |
-| Access clarity | 62.6 |
+| Discoverability | 60.7 |
+| Contract quality | 13.5 |
+| Contract governance | 22.0 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 11.6 |
+| Access clarity | 53.2 |
 
-**Agent readiness 43.0** — agent-ready (gated down from agent-native)
+**Agent readiness 16.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | verified |
-| OpenAPI Examples | partial |
+| Error Semantics | — |
+| OpenAPI Examples | — |
 | Rate Limit Signal | — |
-| Event Surface Described | unknown |
-| Agent Skills | unknown |
-| Well Known Catalog | yes |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
@@ -177,11 +176,17 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
-| Pagination Ratio | — |
+| Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
 
-**Regulatory alignment 20.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 8.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/trackcourier-io/](https://apis.io/providers/trackcourier-io/).
 
