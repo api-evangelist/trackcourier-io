@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-TrackCourier.io provides an online parcel tracking service that aggregates tracking data from over 179 couriers worldwide. Users can enter tracking numbers to view real‑time shipment status, history, and delivery estimates across carriers such as DHL, FedEx, Aramex, and many regional services. The platform offers a public API allowing developers to integrate tracking functionality into applications, with endpoints for creating tracking requests, retrieving status updates, and accessing carrier‑specific details. Documentation and pricing information are publicly available.
+TrackCourier.io provides a unified API for tracking shipments across a wide range of Indian and international couriers, including Speed Post, DTDC, Delhivery, Blue Dart, and many others. Developers can query real‑time status, checkpoint history, and proof‑of‑delivery documents where available, all through a single, consistent endpoint without needing separate integrations for each carrier. The service supports webhook notifications for status changes and offers detailed error handling, making it suitable for e‑commerce platforms, logistics dashboards, and any application that requires reliable parcel tracking.
 
-**Areas:** Shipment Tracking · Tracking API · Logistics · Tracking History · API
+**Areas:** Shipment Tracking · Tracking API · Logistics · Tracking History · Couriers · Proof of Delivery · Webhooks · India
 
 ## TrackCourier.io on APIs.io
 
@@ -74,9 +74,9 @@ Everything profiled for TrackCourier.io is published on APIs.io rather than in t
 
 ### APIs (3)
 
-- [TrackCourier.io Couriers API](https://apis.io/apis/trackcourier-io/trackcourier-io-couriers-api/) — The Couriers API from TrackCourier.io, for couriers.
-- [TrackCourier.io Tracking API](https://apis.io/apis/trackcourier-io/trackcourier-io-tracking-api/) — The Tracking API from TrackCourier.io, for tracking.
-- [TrackCourier.io Webhooks API](https://apis.io/apis/trackcourier-io/trackcourier-io-webhooks-api/) — The Webhooks API from TrackCourier.io, for webhooks.
+- [TrackCourier.io Couriers API](https://apis.io/apis/trackcourier-io/trackcourier-io-couriers-api/) — List every courier the API can track, or look one up by slug or name. These calls are free and need no API key.
+- [TrackCourier.io Tracking API](https://apis.io/apis/trackcourier-io/trackcourier-io-tracking-api/) — Track a shipment by courier and tracking number and get its current state and checkpoint history, with the courier's own proof of delivery for eligible…
+- [TrackCourier.io Webhooks API](https://apis.io/apis/trackcourier-io/trackcourier-io-webhooks-api/) — Create, test and manage webhooks that send a signed event each time a tracked shipment moves, and rotate the signing secret.
 
 ### Published properties
 
@@ -94,10 +94,12 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [TrackCourier.io Agentic Access](https://apis.io/agentic-access/trackcourier-io/trackcourier-io-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (8)
 
 The data models the API reads and writes.
 
+- [Courier](https://apis.io/schemas/trackcourier-io/trackcourier-io-courier/)
+- [CourierList](https://apis.io/schemas/trackcourier-io/trackcourier-io-courier-list/)
 - [Error](https://apis.io/schemas/trackcourier-io/trackcourier-io-error/)
 - [Webhook](https://apis.io/schemas/trackcourier-io/trackcourier-io-webhook/)
 - [WebhookCreateRequest](https://apis.io/schemas/trackcourier-io/trackcourier-io-webhook-create-request/)
@@ -110,6 +112,12 @@ The data models the API reads and writes.
 Linked-data contexts for the provider's vocabulary.
 
 - [Trackcourier Io Context](https://apis.io/jsonld/trackcourier-io/trackcourier-io-context/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [TrackCourier.io Webhooks Overlay](https://apis.io/overlays/trackcourier-io/trackcourier-io-webhooks-overlay/)
 
 #### Governance rules (1)
 
@@ -124,21 +132,38 @@ Authentication, trust centre, and vulnerability disclosure.
 - [TrackCourier.io Authentication](https://apis.io/security/trackcourier-io/trackcourier-io-authentication/)
 - [TrackCourier.io Domain Security](https://apis.io/security/trackcourier-io/trackcourier-io-domain-security/)
 
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [TrackCourier.io Scopes](https://apis.io/scopes/trackcourier-io/trackcourier-io-scopes/)
+
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
 - [TrackCourier.io Plans Pricing](https://apis.io/plans/trackcourier-io/trackcourier-io-plans-pricing/)
 
+#### Rate limits (1)
+
+Published request limits.
+
+- [TrackCourier.io Rate Limits](https://apis.io/rate-limits/trackcourier-io/trackcourier-io-rate-limits/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://trackcourier.io)
+- [Website](https://api.trackcourier.io)
 - [Documentation](https://api.trackcourier.io/docs)
+- [Getting started](https://api.trackcourier.io/docs#quickstart)
+- [API reference](https://api.trackcourier.io/docs)
 - [Pricing](https://api.trackcourier.io/pricing)
-- [Blog](https://trackcourier.io/blog)
-- [Privacy policy](https://trackcourier.io/privacy)
+- [Support](https://api.trackcourier.io/support)
+- [Changelog](https://api.trackcourier.io/changelog)
+- [Blog](https://api.trackcourier.io/blog)
+- [Terms of service](https://api.trackcourier.io/terms)
+- [Privacy policy](https://api.trackcourier.io/privacy)
 
 ## API Evangelist rating
 
